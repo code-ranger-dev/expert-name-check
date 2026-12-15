@@ -1,21 +1,21 @@
 # expert-name-check
 
-> 你的专家名字能打几分？ —— 一个符合 `SKILL.md` 规范的 Agent 技能包。
+> Rate My Expert Name — an Agent skill package compliant with the `SKILL.md` specification.
 
-四维给专家名字打分：硬闸先杀、钩子加分、逐条给改法。
+Run your expert's name through a four-dimension check: instantly understandable and zero-ambiguity hard gates, hook-appeal bonus, and the no-family-traces independence rule. Verdicts and fixes for each dimension — you keep the final call.
 
-## 这个技能做什么
+## What this skill does
 
-给你的专家产品起完名拿不准？过一遍四维体检：一眼懂、零歧义两道硬闸先杀，钩子感拉开好坏，无痕独立保名字自己站得住。逐条给判词和改法，只筛不拍板——最后定名权在你。来自一套真实产品线的命名实战。
+Run your expert's name through a four-dimension check: instantly understandable and zero-ambiguity hard gates, hook-appeal bonus, and the no-family-traces independence rule. Verdicts and fixes for each dimension — you keep the final call.
 
-## 用法
+## Usage
 
-把本仓库的 `SKILL.md` 作为技能定义导入你的 Agent（WorkBuddy / Claude / 其他支持 SKILL.md 规范的助手），按 SKILL.md 内的说明调用。纯本地运行，无需联网。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-## 来自
+## About
 
-一人公司自动化工厂（Davy）。同族技能均为免费开源，MIT 许可。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
 ---
 
-完整能力说明见 [SKILL.md](SKILL.md)。
+See [SKILL.md](SKILL.md) for the full capability description.
